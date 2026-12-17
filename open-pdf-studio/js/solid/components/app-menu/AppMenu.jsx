@@ -164,7 +164,6 @@ export default function AppMenu() {
             </Show>
             <MenuItem id="menu-save-as-ifcx" icon={ICONS.saveAs} label={ifcxOpslaanLabel(t('saveAs'))} disabled={!state.documents[state.activeDocumentIndex]} onClick={() => actionAndClose(opslaanAlsIfcx)} />
             <MenuItem id="menu-pdfa" icon={ICONS.pdfa} label={t('pdfa')} disabled={!state.documents[state.activeDocumentIndex]} onClick={() => actionAndClose(() => openDialog('pdfa'))} />
-            <MenuItem id="menu-print" icon={ICONS.print} label={t('print')} shortcut={sneltoetsVoor('file.print')} onClick={() => actionAndClose(showPrintDialog)} />
             <Show when={isTauri()}><MenuItem id="menu-print-area" icon={ICONS.print} label={t('dialogs:print.selectArea')} disabled={!state.documents[state.activeDocumentIndex]?.pdfDoc} onClick={() => actionAndClose(selectPrintArea)} /></Show>
             <Divider />
             <MenuItem icon={ICONS.annotateScreenshot} label={t('annotateScreenshot')} onClick={() => actionAndClose(() => import('../../../tools/screenshot-annotate.js').then((m) => m.annotateClipboardScreenshot()))} />
