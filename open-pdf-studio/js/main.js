@@ -1,3 +1,4 @@
+import './annotations/multiply.js';
 /**
  * PDF Annotator - Main Entry Point
  *
