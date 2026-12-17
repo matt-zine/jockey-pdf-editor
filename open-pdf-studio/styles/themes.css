@@ -1112,3 +1112,31 @@
 /* ============================================================
    END THEME SYSTEM
    ============================================================ */
+
+/* Jockey: on the dark theme the letters are white, and blue is for accents.
+   #2563eb as text on this gray was too hard to read. */
+:root:not([data-theme]),
+[data-theme="default"] {
+  --theme-accent-ink: #7BA7FF;
+  --theme-file-tab-text: #FFFFFF;
+  --theme-ribbon-text: #E4E4E7;
+  --theme-ribbon-text-hover: #FFFFFF;
+  --theme-ribbon-icon-stroke: #E4E4E7;
+  --theme-ribbon-btn-active-text: #FFFFFF;
+  --theme-ribbon-group-label: #7BA7FF;
+  --theme-ribbon-input-label: #D4D4D8;
+  --theme-ribbon-dropdown-arrow: #D4D4D8;
+  --theme-ctx-tab-text: #FFFFFF;
+  --theme-ctx-tab-active-text: #FFFFFF;
+  --theme-tab-text: #D4D4D8;
+  --theme-panel-tab-text: #D4D4D8;
+  --theme-thumbnail-label: #D4D4D8;
+  --theme-thumbnail-selected-label: #FFFFFF;
+  --theme-app-menu-icon: #E4E4E7;
+  --theme-app-menu-shortcut: #D4D4D8;
+  --theme-app-menu-shortcut-hover: #7BA7FF;
+  --theme-status-text: #D4D4D8;
+  --theme-status-text-label: #C4C4CA;
+  --theme-notifbar-icon: #7BA7FF;
+  --theme-notifbar-btn-text: #FFFFFF;
+}

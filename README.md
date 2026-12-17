@@ -1,3 +1,7 @@
+> **This is a modified copy** of [Open PDF Studio](https://github.com/OpenAEC-Foundation/open-pdf-studio), changed by Jockey in December 2026: blue theme with white text, feet and inches by default, no account or feedback buttons, no MuPDF, built to run embedded in a web page. Same license as the original. Work is on the `jockey` branch.
+>
+> To build: `cd open-pdf-studio && npm ci && npx vite build --mode hosted --base /pdf-studio/`
+
 **English** · [Nederlands](README.nl.md)
 
 <div align="center">

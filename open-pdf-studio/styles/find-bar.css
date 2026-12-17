@@ -119,7 +119,7 @@
 }
 
 .find-count-inline.is-searching {
-  color: var(--theme-accent, #0078d4);
+  color: var(--theme-accent-ink, var(--theme-accent, #0078d4));
 }
 
 /* --- Replace input --- */

@@ -1,0 +1,6 @@
+This PDF editor is a modified version of Open PDF Studio
+(https://github.com/OpenAEC-Foundation/open-pdf-studio), used under the
+GNU Lesser General Public License. See LICENSE.md in the source repository.
+
+The source code of this modified version:
+https://github.com/matt-zine/jockey-pdf-editor

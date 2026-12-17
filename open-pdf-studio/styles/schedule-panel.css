@@ -48,7 +48,7 @@
 }
 .schedule-template-name {
   cursor: default;
-  color: var(--theme-accent, #0066cc);
+  color: var(--theme-accent-ink, var(--theme-accent, #0066cc));
 }
 .schedule-template-name:hover { text-decoration: underline; }
 

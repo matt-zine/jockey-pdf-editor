@@ -428,7 +428,7 @@
   justify-content: center;
   border: 1px solid var(--theme-accent);
   background: var(--theme-surface);
-  color: var(--theme-accent);
+  color: var(--theme-accent-ink, var(--theme-accent));
   z-index: 2;
   pointer-events: none;
 }
