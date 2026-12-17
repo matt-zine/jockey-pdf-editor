@@ -621,7 +621,7 @@
 .link-doel-keuze button:hover,
 .link-doel-keuze button:focus-visible {
   outline: none;
-  background: color-mix(in srgb, var(--theme-accent, #d97706) 25%, transparent);
+  background: color-mix(in srgb, var(--theme-accent, #2563eb) 25%, transparent);
 }
 
 /* Keep waiting feedback inside the PDF and long result lists accessible. */

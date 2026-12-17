@@ -494,7 +494,7 @@ export const DEFAULT_PREFERENCES: Preferences = {
   // Werkruimten met een naam: [{ naam, layout }], en de laatst gekozen.
   workspaces: [],
   activeWorkspace: '',
-  propertiesPanelVisible: true,
+  propertiesPanelVisible: false,
   toolPaletteVisible: true,
   toolPaletteMode: 'docked-left',
   toolPaletteFloatX: 200,
@@ -504,7 +504,7 @@ export const DEFAULT_PREFERENCES: Preferences = {
   paletteRightOrder: [],
 
   // Symbol palette
-  symbolPaletteVisible: true,
+  symbolPaletteVisible: false,
   symbolPaletteMode: 'docked-right',
   symbolPaletteFloatX: 300,
   symbolPaletteFloatY: 150,

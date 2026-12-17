@@ -1281,7 +1281,7 @@
 .measure-status-warning,
 .ribbon-ext-tone-warning {
   font-size: 9px;
-  color: var(--theme-accent, #d97706);
+  color: var(--theme-accent, #2563eb);
 }
 
 /* Theme picker - custom dropdown with color swatches */

@@ -1153,7 +1153,7 @@ export default function CompareView() {
             <input type="checkbox" checked={compareMethod() === 'vector'} onChange={(e) => setCompareMethod(e.currentTarget.checked ? 'vector' : 'pixel')} />
             {t('compare.methodVector') || 'Vector'}
             <Show when={compareMethod() === 'vector' && compareMethodUsed() !== 'vector' && !compareDetecting()}>
-              <span style="color:#b45309;">({t('compare.methodPixelFallback') || 'pixels: not a vector page'})</span>
+              <span style="color:#1d4ed8;">({t('compare.methodPixelFallback') || 'pixels: not a vector page'})</span>
             </Show>
           </label>
 
@@ -1456,7 +1456,7 @@ function ConfidenceBadge(props) {
   const color = () => {
     const c = info().confidence;
     if (info().source !== 'auto' || !Number.isFinite(c)) return '#555';
-    return c >= 0.8 ? '#15803d' : c >= 0.5 ? '#b45309' : '#b91c1c';
+    return c >= 0.8 ? '#15803d' : c >= 0.5 ? '#1d4ed8' : '#b91c1c';
   };
   const title = () => {
     const i = info();

@@ -165,22 +165,12 @@ export default function TitleBar() {
       </div>
 
       <div class="title-bar-center">
-        <span class="app-title">{tCommon('appName')} v{appVersion()}</span>
+        
         <span class="file-name">{fileName()}</span>
       </div>
 
       <div class="window-controls">
         {/* The OpenAEC account, the same in every OpenAEC tool. */}
-        <AccountButton />
-        <button
-          id="send-feedback"
-          class="send-feedback-btn"
-          disabled={feedbackUit}
-          title={feedbackUit ? meldingTekst(tCommon, tCommon('sendFeedback')) : undefined}
-          onClick={() => openDialog('feedback')}
-        >
-          {tCommon('sendFeedback')}
-        </button>
         {isTauri() && <>
           <button class="window-btn" title={tCommon('minimize')} disabled={hasDialogs()}
             onClick={() => import('../../core/platform.js').then(m => m.minimizeWindow())}>

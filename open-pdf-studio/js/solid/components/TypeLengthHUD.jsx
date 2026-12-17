@@ -34,7 +34,7 @@ function _hintFor(kind) {
     case 'length':    return { text: 'len',    color: '#1c6dd0' };
     case 'custom':    return { text: typeLengthLabel(), color: '#1c6dd0' };
     case 'cartesian': return { text: '@dx,dy', color: '#2e8b3d' };
-    case 'polar':     return { text: '@d<θ',  color: '#d97706' };
+    case 'polar':     return { text: '@d<θ',  color: '#2563eb' };
     case 'absolute': return { text: 'abs',    color: '#7c3aed' };
     case 'invalid':  return { text: '?',      color: '#c0382c' };
     default:          return { text: '',       color: '#666666' };

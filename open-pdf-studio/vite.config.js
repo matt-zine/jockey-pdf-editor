@@ -37,6 +37,8 @@ export default defineConfig(({ mode }) => ({
       // Linux lack them. The legacy build ships the polyfills.
       { find: /^pdfjs-dist$/, replacement: 'pdfjs-dist/legacy/build/pdf.mjs' },
       ...webAliassen(APP, mode),
+      // Jockey: no MuPDF (AGPL) in the bundle. See js/core/mupdf-absent.js.
+      { find: /^mupdf$/, replacement: APP + 'js/core/mupdf-absent.js' },
     ],
   },
   define: {

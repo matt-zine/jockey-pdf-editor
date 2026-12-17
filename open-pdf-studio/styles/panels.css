@@ -2055,11 +2055,11 @@
   background: var(--theme-thumbnail-bg, #3a3a40); color: inherit;
   border: 1px solid var(--theme-panel-border, #555); border-radius: 0;
 }
-.threed-toolbar button.active { border-color: var(--theme-thumbnail-active-border, #d97706); }
+.threed-toolbar button.active { border-color: var(--theme-thumbnail-active-border, #2563eb); }
 .threed-toolbar button:disabled, .threed-toolbar select:disabled { opacity: 0.5; cursor: default; }
 .threed-title { font-weight: 600; }
 .threed-stats, .threed-hint { opacity: 0.65; }
-.threed-notice { color: #b45309; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 320px; }
+.threed-notice { color: #1d4ed8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 320px; }
 .threed-view.compact .threed-notice { color: #fbbf24; }
 .threed-close { font-size: 16px !important; line-height: 1; padding: 0 8px !important; }
 .threed-body { flex: 1; display: flex; min-height: 0; }
@@ -2093,7 +2093,7 @@
 .threed-view.compact .threed-tree { width: 220px; background: rgba(40, 40, 46, 0.92); color: #eee; }
 .threed-activate {
   position: absolute; top: 8px; left: 8px; padding: 4px 12px; font-size: 12px; cursor: default;
-  background: #d97706; color: #fff; border: 1px solid #b45309; border-radius: 0;
+  background: #2563eb; color: #fff; border: 1px solid #1d4ed8; border-radius: 0;
 }
 
 /* 3D toolbar docked at the top of the document area, with the sheet's

@@ -25,7 +25,7 @@ const TAG_COLORS = {
   '[thumb]':       '#60a5fa', // blue
   '[tile]':        '#facc15', // yellow
   '[bitmap-orch]': '#e879f9', // magenta
-  '[tile-orch]':   '#fb923c', // orange
+  '[tile-orch]':   '#60a5fa', // orange
   '[wheel-zoom]':  '#a78bfa', // violet
   '[pre-render]':  '#34d399', // emerald
 };
