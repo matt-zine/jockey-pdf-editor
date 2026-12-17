@@ -165,6 +165,8 @@ export function schaalOpPunt(doc, pageNum, x, y) {
 export function documentHeeftSchaal(doc) {
   if (!doc) return false;
   if (doc.measureScale && doc.measureScale.pixelsPerUnit > 0) return true;
+  // a scale picked for this page in the status bar counts too
+  if (doc.pageScales?.[doc.currentPage || 1]) return true;
   if (doc.pdfViewports && Object.values(doc.pdfViewports).some((lijst) => Array.isArray(lijst) && lijst.length > 0)) {
     return true;
   }
