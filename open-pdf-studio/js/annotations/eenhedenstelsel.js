@@ -68,11 +68,11 @@ export function standaardenVoorStelsel(stelsel = schaalSysteem()) {
 export function migreerStelselStandaard(opgeslagen) {
   if (!opgeslagen || opgeslagen.unitsDefaultMetric === true) return opgeslagen;
   if (opgeslagen.scaleUnitSystem === undefined || opgeslagen.scaleUnitSystem === 'both') {
-    opgeslagen.scaleUnitSystem = 'metric';
+    opgeslagen.scaleUnitSystem = 'imperial';
   }
   // Papiermaten: de oude standaard (punten) wordt millimeters.
   if (opgeslagen.paperSizeUnit === undefined || opgeslagen.paperSizeUnit === 'pt') {
-    opgeslagen.paperSizeUnit = 'mm';
+    opgeslagen.paperSizeUnit = 'in';
   }
   opgeslagen.unitsDefaultMetric = true;
   return opgeslagen;

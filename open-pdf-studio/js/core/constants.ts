@@ -307,12 +307,12 @@ export const DEFAULT_PREFERENCES: Preferences = {
   scaleCheckWarnPercent: 2,
   // Imperiale lengtes (#996): 'decimal' (12.53 ft) of 'feetInch' (12'-6 3/8"),
   // kleinste breuk 1/2 .. 1/64 inch. Oppervlaktes blijven in sq ft.
-  imperialLengthFormat: 'decimal',
+  imperialLengthFormat: 'feetInch',
   imperialFractionPrecision: 16,
   // Welke standaardschalen de schaallijsten tonen (#996): 'metric',
   // 'imperial' of 'both'. Standaard metrisch: imperiale schalen en inches
   // verschijnen pas als de gebruiker daarvoor kiest.
-  scaleUnitSystem: 'metric',
+  scaleUnitSystem: 'imperial',
   // Eenmalige overgang van de oude standaard 'both' naar 'metric' is gedaan
   // (eenhedenstelsel.js, migreerStelselStandaard).
   unitsDefaultMetric: true,
@@ -474,7 +474,7 @@ export const DEFAULT_PREFERENCES: Preferences = {
   // Unit for paper sizes in the properties panel (image width/height, scale
   // bar height): 'mm' | 'cm' | 'in' | 'pt' (#598). Display only — the model
   // stays in page points.
-  paperSizeUnit: 'mm',
+  paperSizeUnit: 'in',
   // Keyboard shortcuts changed by the user (#714): only the commands whose
   // shortcuts differ from the defaults, { 'view.fitPage': ['Ctrl+K'] }.
   // See core/keybindings/registry.js.
